@@ -20,7 +20,9 @@ A [Pi](https://pi.dev/) extension that hides the raw chain of thought and shows 
   `/thinking-summary` with no argument cycles summary → compact → expanded → summary. Pass a mode name (e.g. `/thinking-summary expanded`) to switch directly; tab-completion suggests the three modes. The extension registers no shortcut, so all built-in keys stay untouched.
 - **Persistence**: duration and final title are stored in session entries, so `/resume` restores them.
 
-## Installation
+## Credits
+
+This extension is derived from [pi-compact-thinking](https://github.com/nostalfinals/pi-compact-thinking) by Nostal Yuu (MIT) — the `compact` view mode and the animated rendering approach build on its design.
 
 ```bash
 pi install npm:pi-thinking-summary
